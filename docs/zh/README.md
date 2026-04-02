@@ -105,7 +105,15 @@ build-your-own-claude-code/
 
 1. **一台电脑**（Mac/Linux/Windows都行）
 2. **OpenClaw**（你的AI agent）
-3. **Anthropic API Key**（用于调用Claude）
+3. **LLM API Key** - 支持多种提供商：
+   - OpenAI（或任何OpenAI兼容的API）
+   - Anthropic（Claude）
+   - Kimi（月之暗面）
+   - Minimax
+   - DeepSeek
+   - 任何OpenAI兼容的端点
+
+> **小提示**：OpenClaw会自动把项目配置成与自己当前使用的模型相同。这意味着你的"my-claude"会使用与OpenClaw一样的API！
 
 ### 第一步
 

@@ -99,7 +99,15 @@ build-your-own-claude-code/
 
 1. **A computer** (Mac/Linux/Windows)
 2. **OpenClaw** (your AI agent)
-3. **Anthropic API Key** (to call Claude)
+3. **An LLM API Key** - supports multiple providers:
+   - OpenAI (or any OpenAI-compatible API)
+   - Anthropic (Claude)
+   - Kimi (Moonshot)
+   - Minimax
+   - DeepSeek
+   - Any OpenAI-compatible endpoint
+
+> **Pro Tip**: OpenClaw will configure the project to use the same model it's currently running on. This means your "my-claude" will use the same API as your OpenClaw!
 
 ### First Step
 
